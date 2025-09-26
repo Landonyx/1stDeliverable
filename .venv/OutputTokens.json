@@ -1,0 +1,372 @@
+{
+  "Token 0": {
+    "ID": 0,
+    "Token Type": "Keyword",
+    "Value": "import"
+  },
+  "Token 1": {
+    "ID": 501,
+    "Token Type": "StringLiteral",
+    "Value": "scl.h"
+  },
+  "Token 2": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  },
+  "Token 3": {
+    "ID": 2,
+    "Token Type": "Keyword",
+    "Value": "implementations"
+  },
+  "Token 4": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  },
+  "Token 5": {
+    "ID": 3,
+    "Token Type": "Keyword",
+    "Value": "function"
+  },
+  "Token 6": {
+    "ID": 1,
+    "Token Type": "Keyword",
+    "Value": "main"
+  },
+  "Token 7": {
+    "ID": 4,
+    "Token Type": "Keyword",
+    "Value": "return"
+  },
+  "Token 8": {
+    "ID": 5,
+    "Token Type": "Keyword",
+    "Value": "type"
+  },
+  "Token 9": {
+    "ID": 20,
+    "Token Type": "Keyword",
+    "Value": "float"
+  },
+  "Token 10": {
+    "ID": 6,
+    "Token Type": "Keyword",
+    "Value": "is"
+  },
+  "Token 11": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  },
+  "Token 12": {
+    "ID": 7,
+    "Token Type": "Keyword",
+    "Value": "variables"
+  },
+  "Token 13": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  },
+  "Token 14": {
+    "ID": 8,
+    "Token Type": "Keyword",
+    "Value": "define"
+  },
+  "Token 15": {
+    "ID": 201,
+    "Token Type": "Identifier",
+    "Value": "a"
+  },
+  "Token 16": {
+    "ID": 9,
+    "Token Type": "Keyword",
+    "Value": "of"
+  },
+  "Token 17": {
+    "ID": 5,
+    "Token Type": "Keyword",
+    "Value": "type"
+  },
+  "Token 18": {
+    "ID": 20,
+    "Token Type": "Keyword",
+    "Value": "float"
+  },
+  "Token 19": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  },
+  "Token 20": {
+    "ID": 8,
+    "Token Type": "Keyword",
+    "Value": "define"
+  },
+  "Token 21": {
+    "ID": 202,
+    "Token Type": "Identifier",
+    "Value": "b"
+  },
+  "Token 22": {
+    "ID": 9,
+    "Token Type": "Keyword",
+    "Value": "of"
+  },
+  "Token 23": {
+    "ID": 5,
+    "Token Type": "Keyword",
+    "Value": "type"
+  },
+  "Token 24": {
+    "ID": 20,
+    "Token Type": "Keyword",
+    "Value": "float"
+  },
+  "Token 25": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  },
+  "Token 26": {
+    "ID": 8,
+    "Token Type": "Keyword",
+    "Value": "define"
+  },
+  "Token 27": {
+    "ID": 203,
+    "Token Type": "Identifier",
+    "Value": "c"
+  },
+  "Token 28": {
+    "ID": 9,
+    "Token Type": "Keyword",
+    "Value": "of"
+  },
+  "Token 29": {
+    "ID": 5,
+    "Token Type": "Keyword",
+    "Value": "type"
+  },
+  "Token 30": {
+    "ID": 20,
+    "Token Type": "Keyword",
+    "Value": "float"
+  },
+  "Token 31": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  },
+  "Token 32": {
+    "ID": 10,
+    "Token Type": "Keyword",
+    "Value": "begin"
+  },
+  "Token 33": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  },
+  "Token 34": {
+    "ID": 11,
+    "Token Type": "Keyword",
+    "Value": "display"
+  },
+  "Token 35": {
+    "ID": 501,
+    "Token Type": "StringLiteral",
+    "Value": "Basic float multiplication"
+  },
+  "Token 36": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  },
+  "Token 37": {
+    "ID": 12,
+    "Token Type": "Keyword",
+    "Value": "set"
+  },
+  "Token 38": {
+    "ID": 204,
+    "Token Type": "Identifier",
+    "Value": "x"
+  },
+  "Token 39": {
+    "ID": 101,
+    "Token Type": "Operator",
+    "Value": "="
+  },
+  "Token 40": {
+    "ID": 401,
+    "Token Type": "NumericLiteral",
+    "Value": "1.5"
+  },
+  "Token 41": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  },
+  "Token 42": {
+    "ID": 12,
+    "Token Type": "Keyword",
+    "Value": "set"
+  },
+  "Token 43": {
+    "ID": 205,
+    "Token Type": "Identifier",
+    "Value": "y"
+  },
+  "Token 44": {
+    "ID": 101,
+    "Token Type": "Operator",
+    "Value": "="
+  },
+  "Token 45": {
+    "ID": 401,
+    "Token Type": "NumericLiteral",
+    "Value": "3.0"
+  },
+  "Token 46": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  },
+  "Token 47": {
+    "ID": 11,
+    "Token Type": "Keyword",
+    "Value": "display"
+  },
+  "Token 48": {
+    "ID": 501,
+    "Token Type": "StringLiteral",
+    "Value": "a is: "
+  },
+  "Token 49": {
+    "ID": 101,
+    "Token Type": "Operator",
+    "Value": ","
+  },
+  "Token 50": {
+    "ID": 201,
+    "Token Type": "Identifier",
+    "Value": "a"
+  },
+  "Token 51": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  },
+  "Token 52": {
+    "ID": 11,
+    "Token Type": "Keyword",
+    "Value": "display"
+  },
+  "Token 53": {
+    "ID": 501,
+    "Token Type": "StringLiteral",
+    "Value": "b is: "
+  },
+  "Token 54": {
+    "ID": 101,
+    "Token Type": "Operator",
+    "Value": ","
+  },
+  "Token 55": {
+    "ID": 202,
+    "Token Type": "Identifier",
+    "Value": "b"
+  },
+  "Token 56": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  },
+  "Token 57": {
+    "ID": 12,
+    "Token Type": "Keyword",
+    "Value": "set"
+  },
+  "Token 58": {
+    "ID": 203,
+    "Token Type": "Identifier",
+    "Value": "c"
+  },
+  "Token 59": {
+    "ID": 101,
+    "Token Type": "Operator",
+    "Value": "="
+  },
+  "Token 60": {
+    "ID": 201,
+    "Token Type": "Identifier",
+    "Value": "a"
+  },
+  "Token 61": {
+    "ID": 108,
+    "Token Type": "Operator",
+    "Value": "*"
+  },
+  "Token 62": {
+    "ID": 202,
+    "Token Type": "Identifier",
+    "Value": "b"
+  },
+  "Token 63": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  },
+  "Token 64": {
+    "ID": 11,
+    "Token Type": "Keyword",
+    "Value": "display"
+  },
+  "Token 65": {
+    "ID": 501,
+    "Token Type": "StringLiteral",
+    "Value": "Result of multiplication is: "
+  },
+  "Token 66": {
+    "ID": 101,
+    "Token Type": "Operator",
+    "Value": ","
+  },
+  "Token 67": {
+    "ID": 203,
+    "Token Type": "Identifier",
+    "Value": "c"
+  },
+  "Token 68": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  },
+  "Token 69": {
+    "ID": 13,
+    "Token Type": "Keyword",
+    "Value": "exit"
+  },
+  "Token 70": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  },
+  "Token 71": {
+    "ID": 14,
+    "Token Type": "Keyword",
+    "Value": "endfun"
+  },
+  "Token 72": {
+    "ID": 1,
+    "Token Type": "Keyword",
+    "Value": "main"
+  },
+  "Token 73": {
+    "ID": 998,
+    "Token Type": "End of Statement",
+    "Value": "EOS"
+  }
+}

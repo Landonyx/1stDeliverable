@@ -1,0 +1,23 @@
+/* basic testing program - multiplies 2 floats */
+import "scl.h"
+
+implementations
+
+function main return type float is
+
+variables
+	define a of type float
+	define b of type float
+	define c of type float
+
+begin
+	display "Basic float multiplication"
+	set x = 1.5
+	set y = 3.0
+	display "a is: ", a
+	display "b is: ", b
+	set c = a * b
+	display "Result of multiplication is: ", c
+	exit
+endfun main
+	
